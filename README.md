@@ -331,3 +331,7 @@ If you encounter any issues:
 Built with ❤️ using Vanilla JavaScript and Web Components
 
 
+
+## Automated checks
+
+Run `npm test` with Node.js 22+ to verify required-field, contact, date-range and per-user browser-storage behavior. These are unit checks; PDF rendering and the full browser flow still need end-to-end coverage.
